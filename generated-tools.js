@@ -1,5 +1,5 @@
 window.generatedTeacherTools = {
-  "generatedAt": "2026-11-20T01:40:04.462Z",
+  "generatedAt": "2026-12-09T23:06:53.515Z",
   "teachers": {
     "정승원": [
       {
@@ -948,6 +948,14 @@ window.generatedTeacherTools = {
           "수업활동"
         ],
         "url": "https://shootting.github.io/student-app/geometry/shadow_projection.html"
+      },
+      {
+        "title": "1차시부터 시작",
+        "description": "정종엽 선생님의 웹툴입니다.",
+        "tags": [
+          "인공지능 수학"
+        ],
+        "url": "https://shootting.github.io/student-app/ai-math/sessions/02-linear"
       }
     ],
     "백승욱": [
@@ -1234,8 +1242,8 @@ window.generatedTeacherTools = {
     },
     "정종엽": {
       "status": "success",
-      "count": 8,
-      "pagesVisited": 11,
+      "count": 9,
+      "pagesVisited": 13,
       "pageErrors": []
     },
     "백승욱": {
